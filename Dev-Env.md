@@ -7,4 +7,4 @@
 1. On Github desktop repo > open in vs code
 1. ctrl + \` > type: `cd tres-leches` > type `npm i` > `npm start `
 1. `npm i -g firebase-tools@latest`
-1. `firebase login`
+1. Open a new command line (not in vs code) and type `firebase login`
