@@ -1,0 +1,1 @@
+[Gallery of Font Awesome icons](https://fontawesome.com/icons?d=gallery&m=free)
